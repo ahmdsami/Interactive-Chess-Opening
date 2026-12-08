@@ -1,5 +1,9 @@
 # ♟️ Interactive Chess Opening
 
+![Status](https://img.shields.io/badge/Status-Work%20in%20Progress-yellow?style=for-the-badge)
+
+> 🚧 **Under Active Development:** This project is currently a work in progress. Features, UI components, and opening databases are actively being built and refined.
+
 > **Master the first 10 moves of the game—visually, interactively, and intuitively.**
 
 An interactive web application designed to help chess players explore, visualize, and practice popular chess openings, traps, and mainlines in real time.
