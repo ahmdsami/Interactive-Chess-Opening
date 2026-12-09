@@ -114,7 +114,8 @@ audio {
     border-radius: 8px;
     padding: 20px 10px;
     overflow-y: auto;
-
+    height: 200px;
+    max-height: 250px;
     h2 {
         color: #fbc273;
         font-size: 32px;
