@@ -1,6 +1,9 @@
 import { useState } from 'react'
 import Styles from './Styles/boardStyle.module.css'
-export default function Moveshistory({currentMove, handleLoadPGN}) { 
+export default function Moveshistory(
+        {currentMove, handleLoadPGN, handleNextMove, 
+        handlePreviousMove, handleStartingMove, handleFinalMove}) 
+    { 
     const [pgnGame, setPgnGame] = useState('empty')
 
     return (
@@ -34,6 +37,12 @@ export default function Moveshistory({currentMove, handleLoadPGN}) {
                         )
                     })
                 }
+            </div>
+            <div className={Styles.controls}>
+                <button onClick={handleStartingMove}>First</button>
+                <button onClick={handlePreviousMove}>back</button>
+                <button onClick={handleNextMove}>next</button>
+                <button onClick={handleFinalMove}>Last</button>
             </div>
         </section>
     )
