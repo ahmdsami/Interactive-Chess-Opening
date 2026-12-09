@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Chess } from 'chess.js'
 import Square from './Square'
 import Moveshistory  from './movesHistory'
@@ -14,7 +14,7 @@ export default function ChessBoard() {
     const [selectedSquare, setSelectedSquare] = useState(null)
     const [legalMoves, setLegalMoves] = useState([]);
     const [movesHistory, setMovesHistory] = useState([]);
-    
+    const [currentMoveIndex, setCurrentMoveIndex] = useState(0);
     
     function playSound(soundFile) {
         const audio = new Audio(soundFile);
@@ -118,27 +118,36 @@ export default function ChessBoard() {
     function handleLoadPGN(pgn) {
         gameRef.current.loadPgn(pgn) 
         setBoard(gameRef.current.board())
-        console.log(gameRef.current.history())
-        if(movesHistory.length === 0)
-            setMovesHistory(gameRef.current.history())
-        else 
-            setMovesHistory([' ', gameRef.current.history()])
+        setMovesHistory(gameRef.current.history())
+        setCurrentMoveIndex(movesHistory.length);
     }
     // handling pgn clicked.
-    function pgnClick(pgn, targetValue) {
-        if(pgn.includes(targetValue) === gameRef.current.history()) {
-            setBoard(gameRef.current.board())
-            setMovesHistory(gameRef.current.history())
-            console.log(pgn)
-            console.log(movesHistory)
-        }
-        else {
-            setBoard(gameRef.current.board())
-            setMovesHistory([' ', gameRef.current.history()])
-            console.log(pgn)
-            console.log(movesHistory)
-        }
+
+    function handleNextMove() {
+        if(currentMoveIndex < movesHistory.length) 
+            setCurrentMoveIndex(currentMoveIndex + 1)
     }
+    function handlePreviousMove() {
+        if(currentMoveIndex > 0)
+            setCurrentMoveIndex(currentMoveIndex - 1)
+    }
+    function handleStartingMove() {
+        setCurrentMoveIndex(0)
+    }
+    function handleFinalMove() {
+        setCurrentMoveIndex(movesHistory.length - 1)
+    }
+
+    useEffect(() => {
+        gameRef.current.reset()
+        
+        movesHistory.slice(0, currentMoveIndex).forEach((move) => {
+            gameRef.current.move(move)
+        })
+
+        setBoard(gameRef.current.board())
+
+    }, [currentMoveIndex])
 
     return (
         <section className={Styles.ChessBoardParent}>
@@ -163,7 +172,10 @@ export default function ChessBoard() {
             <Moveshistory 
                 currentMove= { movesHistory } 
                 handleLoadPGN = { handleLoadPGN } 
-                pgnClick = {pgnClick}
+                handleNextMove = {handleNextMove}
+                handlePreviousMove = {handlePreviousMove}
+                handleStartingMove = {handleStartingMove}
+                handleFinalMove = {handleFinalMove}
             />
         </section>
     )
