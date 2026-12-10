@@ -28,6 +28,19 @@ export default function ChessBoard() {
         return files[col] + (8 - row);
     }
 
+
+    // voice move handle 
+    function voiceMoveHandle(move) {
+        if (gameRef.current.inCheck())
+            playSound(moveCheck)
+        else if (move.promonpmtion)
+            playSound(promote)
+        else if (move.captured)
+            playSound(capture)
+        else
+            playSound(moveSelf)
+    }
+
     // We'll add the new logic here.
     function handleSquareClick(row, col) {
         const clickedPiece = board[row][col]
@@ -80,14 +93,7 @@ export default function ChessBoard() {
                     return 
                 } 
                 */  
-                if (gameRef.current.inCheck())
-                    playSound(moveCheck)
-                else if (move.promonpmtion)
-                    playSound(promote)
-                else if (move.captured)
-                    playSound(capture)
-                else
-                    playSound(moveSelf)
+                voiceMoveHandle(move)
                 
 
             } catch(error) {
@@ -123,8 +129,8 @@ export default function ChessBoard() {
         setMovesHistory(gameRef.current.history())
         setCurrentMoveIndex(movesHistory.length);
     }
-    // handling pgn clicked.
-
+    
+    // handle controls moves
     function handleNextMove() {
         if(currentMoveIndex < movesHistory.length) 
             setCurrentMoveIndex(currentMoveIndex + 1)
@@ -146,10 +152,30 @@ export default function ChessBoard() {
         movesHistory.slice(0, currentMoveIndex).forEach((move) => {
             gameRef.current.move(move)
         })
-
+        
         setBoard(gameRef.current.board())
 
     }, [currentMoveIndex])
+    
+    // handle keydown event for move control
+    function handleKeyDown(event) {
+        if(event.key === "ArrowRight") 
+            handleNextMove()
+        else if(event.key === "ArrowLeft")
+            handlePreviousMove()
+        else 
+        return
+    }
+
+    useEffect(() => {
+        window.addEventListener('keydown', handleKeyDown)
+
+        return () => {
+            window.removeEventListener('keydown', handleKeyDown)
+        }
+
+    }, [currentMoveIndex, movesHistory.length])
+    
 
     return (
         <section className={Styles.ChessBoardParent}>
