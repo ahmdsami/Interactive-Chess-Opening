@@ -7,6 +7,8 @@ import capture from '../assets/capture.mp3'
 import moveCheck from '../assets/move-check.mp3' 
 import moveSelf from '../assets/move-self.mp3'
 import promote from '../assets/notify.mp3' 
+
+
 export default function ChessBoard() {
     const gameRef = useRef(new Chess())
     const [board, setBoard] = useState(gameRef.current.board())    
@@ -135,7 +137,7 @@ export default function ChessBoard() {
         setCurrentMoveIndex(0)
     }
     function handleFinalMove() {
-        setCurrentMoveIndex(movesHistory.length - 1)
+        setCurrentMoveIndex(movesHistory.length)
     }
 
     useEffect(() => {
@@ -176,6 +178,7 @@ export default function ChessBoard() {
                 handlePreviousMove = {handlePreviousMove}
                 handleStartingMove = {handleStartingMove}
                 handleFinalMove = {handleFinalMove}
+                setCurrentMoveIndex= {setCurrentMoveIndex}
             />
         </section>
     )
