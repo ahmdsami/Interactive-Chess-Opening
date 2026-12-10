@@ -1,8 +1,8 @@
 import { useState } from 'react'
 import Styles from './Styles/boardStyle.module.css'
 export default function Moveshistory(
-        {currentMove, handleLoadPGN, handleNextMove, 
-        handlePreviousMove, handleStartingMove, handleFinalMove}) 
+        {currentMove, handleLoadPGN, handleNextMove, setCurrentMoveIndex,
+        currentMoveIndex, handlePreviousMove, handleStartingMove, handleFinalMove}) 
     { 
     const [pgnGame, setPgnGame] = useState('empty')
 
@@ -26,17 +26,20 @@ export default function Moveshistory(
             </div>
             <div className={Styles.moveHistory}>
                 <h2>Move History</h2>
+                <div className={Styles.movesCtn}>
                 {
                     currentMove.map((item, index) => { 
                         return (
-                            item.includes('#')
-                            ?
-                                <p key={index}>{item}</p>
-                            :
-                                <p key={index}>{item}</p>
+                            <p  className= {currentMoveIndex === index+1? Styles.highMove:''}
+                                onClick= {()=> {
+                                    setCurrentMoveIndex(index +1)
+                                }}
+                                key={index}>{item}
+                            </p>
                         )
                     })
-                }
+                }    
+                </div>    
             </div>
             <div className={Styles.controls}>
                 <button onClick={handleStartingMove}>First</button>
