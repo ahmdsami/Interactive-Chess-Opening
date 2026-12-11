@@ -33,7 +33,7 @@ export default function ChessBoard() {
     function voiceMoveHandle(move) {
         if (gameRef.current.inCheck())
             playSound(moveCheck)
-        else if (move.promonpmtion)
+        else if (move.promotion)
             playSound(promote)
         else if (move.captured)
             playSound(capture)
@@ -158,7 +158,14 @@ export default function ChessBoard() {
     }, [currentMoveIndex])
     
     // handle keydown event for move control
+    /* making it smarter by adding condition 
+       prevent event triggering when i typing 
+       inside textarea
+    */ 
     function handleKeyDown(event) {
+        if(event.target.tagName === 'TEXTAREA' ||
+            event.target.tagName === 'INPUT'
+        ) return
         if(event.key === "ArrowRight") 
             handleNextMove()
         else if(event.key === "ArrowLeft")
