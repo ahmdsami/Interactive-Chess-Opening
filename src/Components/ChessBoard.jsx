@@ -159,8 +159,8 @@ export default function ChessBoard() {
     
     // handle keydown event for move control
     /* making it smarter by adding condition 
-       prevent event triggering when i typing 
-       inside textarea
+       prevent event triggering when i am 
+       typing inside textarea
     */ 
     function handleKeyDown(event) {
         if(event.target.tagName === 'TEXTAREA' ||
@@ -170,8 +170,6 @@ export default function ChessBoard() {
             handleNextMove()
         else if(event.key === "ArrowLeft")
             handlePreviousMove()
-        else 
-        return
     }
 
     useEffect(() => {
@@ -212,6 +210,7 @@ export default function ChessBoard() {
                 handleStartingMove = {handleStartingMove}
                 handleFinalMove = {handleFinalMove}
                 setCurrentMoveIndex= {setCurrentMoveIndex}
+                currentMoveIndex={currentMoveIndex}
             />
         </section>
     )
