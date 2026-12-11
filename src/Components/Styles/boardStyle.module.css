@@ -140,11 +140,13 @@ audio {
                 color: #fbc273;
             }
         }
+        .movePair p.highMove {
+            background-color: #7e541a;
+            color: #fbc273;
+        }
     }
 }
-.highMove {
-    color: green
-}
+
 .controls {
     width:100%;
     margin: 10px 0;
