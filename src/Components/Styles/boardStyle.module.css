@@ -118,11 +118,11 @@ audio {
         font-size: 32px;
     }
     .movesCtn {
-        border:1px solid #262626;
-        border-radius:8px;
-        padding: 5px;
-        display:grid;
-        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+        border: 1px solid #262626;
+        border-radius: 8px;
+        padding: 8px;
+        display: flex;
+        flex-direction: column;
         gap: 5px;
         
         p {
