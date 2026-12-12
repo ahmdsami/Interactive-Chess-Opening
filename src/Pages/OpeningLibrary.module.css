@@ -1,0 +1,262 @@
+/* main Container <main> */
+
+.openingLibrary {
+    min-height: 100vh;
+    padding: 40px 5%;
+    background: #101a2b;
+    color: #f5f5f5;
+    display: flex;
+    flex-flow: column wrap;
+    align-items: center;
+}
+
+.hero {
+    width: 100%;
+    padding: 55px 40px;
+    margin-bottom: 35px;
+    border-radius: 16px;
+    background: linear-gradient(
+        120deg,
+        #17263c,
+        #263a52,
+        #17263c
+    );
+    border: 1px solid #35465e;
+
+    h1 {
+        font-size: clamp(2rem, 4vw, 3rem);
+        margin-bottom: 12px;
+        color: #f2bd62;
+    }
+    p {
+        width: clamp(30%, 100%, 100%);
+        font-size: 1.05rem;
+        line-height: 2;
+        color: #c3ccda;
+    }
+}
+/* ------------------------ */
+.searchIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #d4a95b;
+    padding: 0 4px 0 0;
+    font-size: 16px;
+}
+
+.searchContainer {
+    width: min(100%, 480px);
+    margin: 28px auto 0;
+
+    display: flex;
+    align-items: center;
+
+    background: #171e2b;
+    border: 1px solid rgba(212, 169, 91, 0.3);
+    border-radius: 12px;
+
+    padding: 5px 14px;
+
+    transition: border-color 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.searchContainer:focus-within {
+    border-color: #d4a95b;
+    box-shadow: 0 0 0 3px rgba(212, 169, 91, 0.12);
+}
+
+.searchContainer input {
+    width: 100%;
+    padding: 12px 8px;
+
+    background: transparent;
+    border: none;
+    outline: none;
+
+    color: #f0dfbd;
+    font-size: 15px;
+}
+
+.searchContainer input::placeholder {
+    color: #87909f;
+}
+
+.clearSearch {
+    background: transparent;
+    border: none;
+    color: #a5adbb;
+    font-size: 23px;
+    cursor: pointer;
+    padding: 4px 8px;
+    transition: color 0.2s ease;
+}
+
+.clearSearch:hover {
+    color: #d4a95b;
+}
+
+/* ------------------------ */
+.openingsGrid {
+    width:100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.openingCard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    padding: 24px 15px;
+    border-radius: 12px;
+    border: 1px solid #35465e;
+    background: linear-gradient(145deg, #1c2a3e, #152236);
+
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.openingCard:hover {
+    transform: translateY(-5px);
+    border-color: #dca94f;
+}
+
+.openingCard h2 {
+    color: #f2bd62;
+    font-size: 1.25rem;
+}
+
+.openingCard p {
+    color: #c3ccda;
+    line-height: 1.6;
+}
+
+.openingCard button {
+    margin-top: auto;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #e5b653;
+    color: #172033;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.openingCard button:hover {
+    background: #f4ca76;
+}
+
+.ecoCode {
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #e5b653;
+    background: #293a50;
+    padding: 5px 10px;
+    border-radius: 6px;
+}
+
+.difficulty {
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 20px;
+    background: #293a50;
+    color: #c3ccda;
+}
+.beginner {
+    background: #183c32;
+    color: #75d6a5;
+}
+
+.intermediate {
+    background: #493b1e;
+    color: #f2bd62;
+}
+
+.advanced {
+    background: #48262b;
+    color: #f28b91;
+}
+
+/* Wrong Search */
+
+.emptyState {
+    grid-column: 1 / -1;
+    min-height: 300px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    padding: 35px 20px;
+
+    background: linear-gradient(
+        145deg,
+        #171e2b,
+        #111722
+    );
+
+    border: 1px solid rgba(212, 169, 91, 0.2);
+    border-radius: 16px;
+
+    text-align: center;
+}
+
+.emptyIcon {
+    width: 65px;
+    height: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(212, 169, 91, 0.1);
+    border: 1px solid rgba(212, 169, 91, 0.25);
+    border-radius: 50%;
+
+    color: #d4a95b;
+    font-size: 30px;
+
+    margin-bottom: 8px;
+}
+
+.emptyState h2 {
+    color: #f0dfbd;
+    font-size: 22px;
+    margin: 0;
+}
+
+.emptyState p {
+    color: #a5adbb;
+    font-size: 14px;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.emptyHint {
+    color: #d4a95b;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+@media (max-width: 900px) {
+    .openingsGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .openingsGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .openingCard {
+        padding: 20px;
+    }
+}
