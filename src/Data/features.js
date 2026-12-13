@@ -5,16 +5,19 @@ export const features = [
     {
         id: 1,
         title: "Opening Library",
-        description: "Discover 10 famous chess openings and learn their characteristics.",     
+        description: "Discover 10 famous chess openings and learn their characteristics.", 
+        img: OpeningImg,
     },
     {
         id: 2,
         title: "Interactive Chess Explorer",
         description: "Explore positions, legal moves, and move history.",
+        img: Interactive,
     },
     {
         id: 3,
         title: "PGN Replayer",
         description: "Import chess games and navigate through every move.",
+        img:Replayer,
     }
 ]
