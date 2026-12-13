@@ -1,0 +1,217 @@
+.about {
+    min-height: 100vh;
+    background: #222;
+    color: #f5f5f5;
+}
+
+.aboutHero {
+    min-height: 420px;
+    padding: 100px 6%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    span {
+        color: #c99a45;
+        font-size: 0.85rem;
+        font-weight: 800;
+        letter-spacing: 3px;
+        margin-bottom: 20px;
+    }
+
+    h1 {
+        color: #f2bd62;
+        font-size: clamp(2.2rem, 5vw, 4rem);
+        line-height: 1.2;
+        max-width: 850px;
+        margin-bottom: 20px;
+    }
+
+    p {
+        color: #bdbdbd;
+        font-size: clamp(1rem, 2vw, 1.2rem);
+        line-height: 1.7;
+        max-width: 650px;
+    }
+}
+
+@media (max-width: 600px) {
+    .aboutHero {
+        min-height: 350px;
+        padding: 80px 5%;
+    }
+}
+
+
+.aboutIntro {
+    padding: 90px 6%;
+    background: #292929;
+}
+
+.introContent {
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: center;
+
+    span {
+        color: #c99a45;
+        font-size: 0.85rem;
+        font-weight: 800;
+        letter-spacing: 3px;
+    }
+
+    h2 {
+        color: #f2bd62;
+        font-size: clamp(1.8rem, 4vw, 2.8rem);
+        margin: 18px 0 25px;
+    }
+
+    p {
+        color: #c5c5c5;
+        font-size: 1rem;
+        line-height: 1.9;
+        margin-bottom: 18px;
+    }
+}
+
+@media (max-width: 600px) {
+    .aboutIntro {
+        padding: 70px 5%;
+    }
+}
+
+
+.techStack {
+    padding: 100px 6%;
+    background: #222;
+}
+
+.techHeader {
+    max-width: 750px;
+    margin: 0 auto 55px;
+    text-align: center;
+
+    span {
+        color: #c99a45;
+        font-size: 0.85rem;
+        font-weight: 800;
+        letter-spacing: 3px;
+    }
+
+    h2 {
+        color: #f2bd62;
+        font-size: clamp(1.8rem, 4vw, 2.8rem);
+        margin: 18px 0;
+    }
+
+    p {
+        color: #bdbdbd;
+        font-size: 1.05rem;
+        line-height: 1.7;
+    }
+}
+
+.techGrid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.techCard {
+    padding: 30px 25px;
+    background: #292929;
+    border: 1px solid rgba(201, 154, 69, 0.2);
+    border-radius: 16px;
+    transition: 0.3s ease;
+
+    &:hover {
+        transform: translateY(-6px);
+        border-color: #c99a45;
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+    }
+
+    h3 {
+        color: #f2bd62;
+        font-size: 1.3rem;
+        margin-bottom: 12px;
+    }
+
+    p {
+        color: #bdbdbd;
+        line-height: 1.7;
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 900px) {
+    .techGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .techStack {
+        padding: 70px 5%;
+    }
+
+    .techGrid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+}
+
+
+.aboutCTA {
+    padding: 100px 6%;
+    background: #292929;
+    text-align: center;
+
+    span {
+        color: #c99a45;
+        font-size: 0.85rem;
+        font-weight: 800;
+        letter-spacing: 3px;
+    }
+
+    h2 {
+        color: #f2bd62;
+        font-size: clamp(2rem, 4vw, 3rem);
+        margin: 20px 0;
+    }
+
+    p {
+        color: #bdbdbd;
+        max-width: 650px;
+        margin: 0 auto 30px;
+        line-height: 1.8;
+    }
+}
+
+.ctaButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 24px;
+    border-radius: 12px;
+    background: #c99a45;
+    color: #222;
+    text-decoration: none;
+    font-weight: 800;
+    transition: 0.3s ease;
+
+    &:hover {
+        background: #e0b45f;
+        transform: translateY(-3px);
+        box-shadow: 0 8px 22px rgba(201, 154, 69, 0.25);
+    }
+}
+
+@media (max-width: 600px) {
+    .aboutCTA {
+        padding: 75px 5%;
+    }
+}
