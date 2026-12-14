@@ -58,7 +58,9 @@ An interactive chess application built with React that allows users to explore f
 
 ### 📱 Tablet Experience
 
-![Home Page - Tablet](src/assets/HomeTabletScreen.png)
+<p align="center">
+  <img src="src/assets/HomeTabletScreen.png" width="90%" alt="Home Page - Tablet" />
+</p>
 
 
 ## 🚀 Getting Started
