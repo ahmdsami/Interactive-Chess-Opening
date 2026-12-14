@@ -1,11 +1,8 @@
 # ♟️ Interactive Chess Opening Explorer
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Site-brightgreen?style=for-the-badge&logo=github)](https://ahmdsami.github.io/Interactive-Chess-Opening/)
 ![Project Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge)
 ![React](https://img.shields.io/badge/React-JavaScript-blue?style=for-the-badge)
 ![Vite](https://img.shields.io/badge/Built%20With-Vite-646CFF?style=for-the-badge)
-
-🌐 **Live Website:** [https://ahmdsami.github.io/Interactive-Chess-Opening/](https://ahmdsami.github.io/Interactive-Chess-Opening/)
 
 An interactive chess application built with React that allows users to explore famous chess openings, interact with a chessboard, and import and replay chess games using PGN notation.
 
@@ -44,18 +41,71 @@ An interactive chess application built with React that allows users to explore f
 - **React Router** — Navigation and routing.
 - **chess.js** — Chess rules, legal moves, and PGN handling.
 
-## 📸 Project Preview
+## 🚀 Getting Started
 
-<table align="center">
-  <tr>
-    <td width="50%">
-      <img src="src/assets/HomePcScreen.png" width="100%" height="300" style="object-fit: cover;" alt="Home Page - Desktop" />
-      <p align="center"><b>Home Page</b></p>
-    </td>
-    <td width="50%">
-      <img src="src/assets/ChessExplorerPcScreen.png" width="100%" height="300" style="object-fit: cover;" alt="Chess Explorer - Desktop" />
-      <p align="center"><b>Chess Explorer</b></p>
-    </td>
-  </tr>
-</table>
-ئ
+Follow these steps to run the project locally.
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/ahmdsami/Interactive-Chess-Opening.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd Interactive-Chess-Opening
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal to explore the application.
+
+## 📁 Project Structure
+
+```text
+Interactive-Chess-Opening/
+├── src/
+│   ├── Components/
+│   ├── Pages/
+│   ├── data/
+│   ├── assets/
+│   └── ...
+├── index.html
+├── package.json
+├── package-lock.json
+├── vite.config.js
+└── README.md
+```
+
+## 🎯 Project Goals
+
+This project was built to strengthen my React and JavaScript skills through practical implementation of:
+
+- Component-based architecture.
+- React state management and hooks.
+- Interactive UI development.
+- Chess game logic and move validation.
+- PGN parsing and game replay.
+- Responsive web design.
+- Client-side routing.
+
+## 🔮 Future Improvements
+
+- Automatic game playback with play and pause controls.
+- Additional chess openings and variations.
+- More advanced opening explanations and analysis.
+
+---
+
+**Built with ♟️ and React.js.**
