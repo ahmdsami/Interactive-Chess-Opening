@@ -42,7 +42,7 @@ An interactive chess application built with React that allows users to explore f
 - **chess.js** — Chess rules, legal moves, and PGN handling.
 ## 📸 Project Preview
 
-<table>
+<table align='center'>
   <tr>
     <td width="50%">
       <img src="src/assets/HomePcScreen.png" width="100%" height="220" style="object-fit: cover;" alt="Home Page - Desktop" />
