@@ -1,0 +1,84 @@
+import Styles from './About.module.css'
+import { Link } from 'react-router-dom'
+
+export default function About() {
+    return (
+        <main className={Styles.about}>
+            <section className={Styles.aboutHero}>
+                <span>ABOUT THE PROJECT</span>
+                <h1>More Than Just a Chessboard</h1>
+                <p>
+                    Discover the ideas, technology, and passion
+                    behind Chess Explorer.
+                </p>
+            </section>
+            <section className={Styles.aboutIntro}>
+                <div className={Styles.introContent}>
+                    <span>OUR PURPOSE</span>
+                    <h2>Explore. Learn. Understand.</h2>
+                    <p>
+                        Chess Explorer is an interactive platform designed
+                        to help chess enthusiasts discover famous openings,
+                        explore chess positions, and understand the flow
+                        of a game.
+                    </p>
+                    <p>
+                        Whether you're studying an opening or replaying
+                        a complete chess game, the goal is to make learning
+                        chess more engaging and accessible.
+                    </p>
+                </div>
+            </section>
+            <section className={Styles.techStack}>
+                <div className={Styles.techHeader}>
+                    <span>BUILT WITH</span>
+                    <h2>Technologies Behind the Project</h2>
+                    <p>
+                        Modern tools working together to create
+                        an interactive chess experience.
+                    </p>
+                </div>
+
+                <div className={Styles.techGrid}>
+                    <div className={Styles.techCard}>
+                        <h3>React.js</h3>
+                        <p>Building reusable and interactive UI components.</p>
+                    </div>
+
+                    <div className={Styles.techCard}>
+                        <h3>JavaScript</h3>
+                        <p>Managing application logic and user interactions.</p>
+                    </div>
+
+                    <div className={Styles.techCard}>
+                        <h3>CSS Modules</h3>
+                        <p>Creating responsive layouts and component styling.</p>
+                    </div>
+
+                    <div className={Styles.techCard}>
+                        <h3>React Router</h3>
+                        <p>Managing navigation between application pages.</p>
+                    </div>
+
+                    <div className={Styles.techCard}>
+                        <h3>chess.js</h3>
+                        <p>Handling chess rules, legal moves, and game logic.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section className={Styles.aboutCTA}>
+                <span>READY TO EXPLORE?</span>
+                <h2>Your Chess Journey Starts Here.</h2>
+                <p>
+                    Discover famous openings, explore chess positions,
+                    and replay your favorite games.
+                </p>
+
+                <Link to="/openings" className={Styles.ctaButton}>
+                    Explore Chess Openings
+                </Link>
+            </section>
+        </main>
+    )
+}
