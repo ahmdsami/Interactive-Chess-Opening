@@ -42,24 +42,34 @@ An interactive chess application built with React that allows users to explore f
 - **chess.js** — Chess rules, legal moves, and PGN handling.
 ## 📸 Project Preview
 
-### 🖥️ Desktop Experience
+<table>
+  <tr>
+    <td width="50%">
+      <img src="src/assets/HomePcScreen.png" width="100%" alt="Home Page - Desktop" />
+      <p align="center"><b>Home Page</b></p>
+    </td>
+    <td width="50%">
+      <img src="src/assets/ChessExplorerPcScreen.png" width="100%" alt="Chess Explorer - Desktop" />
+      <p align="center"><b>Chess Explorer</b></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="src/assets/OpeningLibraryPcScreen.png" width="100%" alt="Opening Library - Desktop" />
+      <p align="center"><b>Opening Library</b></p>
+    </td>
+    <td width="50%">
+      <img src="src/assets/HomeTabletScreen.png" width="100%" alt="Home Page - Tablet" />
+      <p align="center"><b>Tablet View</b></p>
+    </td>
+  </tr>
+</table>
 
-**Home Page**
-
-![Home Page](src/assets/HomePcScreen.png)
-
-**Chess Explorer**
-
-![Chess Explorer](src/assets/ChessExplorerPcScreen.png)
-
-**About Page**
-
-![About Page](src/assets/AboutPcScreen.png)
-
-### 📱 Tablet Experience
+### 📱 Mobile Experience
 
 <p align="center">
-  <img src="src/assets/HomeTabletScreen.png" width="90%" alt="Home Page - Tablet" />
+  <img src="src/assets/ExplorerMobileScreen.png" width="30%" alt="Chess Explorer Mobile" />
+  <img src="src/assets/OPenMobileScreen.png" width="30%" alt="Opening Library Mobile" />
 </p>
 
 
