@@ -40,7 +40,27 @@ An interactive chess application built with React that allows users to explore f
 - **CSS Modules** — Component-level styling.
 - **React Router** — Navigation and routing.
 - **chess.js** — Chess rules, legal moves, and PGN handling.
+## 📸 Screenshots
 
+### Desktop View
+
+| Home Page | Opening Library |
+|---|---|
+| ![Home Page](src/assets/HomePcScreen.png) | ![Opening Library](src/assets/OpeningLibraryPcScreen.png) |
+
+| Chess Explorer | About Page |
+|---|---|
+| ![Chess Explorer](src/assets/ChessExplorerPcScreen.png) | ![About Page](src/assets/AboutPcScreen.png) |
+
+### Tablet View
+
+![Home Page - Tablet](src/assets/HomeTabletScreen.png)
+
+### Mobile View
+
+| Chess Explorer | Opening Library |
+|---|---|
+| ![Chess Explorer - Mobile](src/assets/ExplorerMobileScreen.png) | ![Opening Library - Mobile](src/assets/OPenMobileScreen.png) |
 ## 🚀 Getting Started
 
 Follow these steps to run the project locally.
