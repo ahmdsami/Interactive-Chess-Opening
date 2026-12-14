@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import Header from '../Components/Header';
 import Styles from './OpeningLibrary.module.css';
-import openings from '../data/openings';
+import openings from '../Data/openings';
 
 export default function OpeningLibrary() {
     const [searchTerm, setSearchTerm] = useState('')
