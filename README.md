@@ -5,7 +5,7 @@
 ![Vite](https://img.shields.io/badge/Built%20With-Vite-646CFF?style=for-the-badge)
 
 An interactive chess application built with React that allows users to explore famous chess openings, interact with a chessboard, and import and replay chess games using PGN notation.
-
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Site-brightgreen?style=for-the-badge&logo=github)](https://ahmdsami.github.io/Interactive-Chess-Opening/)
 ## ✨ Features
 
 ### ♟️ Interactive Chess Explorer
