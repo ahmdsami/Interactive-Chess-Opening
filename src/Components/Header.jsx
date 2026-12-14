@@ -33,7 +33,7 @@ export default function Header() {
                 <ul>
                     <li>
                         <NavLink 
-                            to='/'
+                            to='/Interactive-Chess-Opening'
                             className={({isActive}) => isActive ? Styles.active: ''}
                             onClick={closeMenu}
                         >
