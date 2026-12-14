@@ -13,7 +13,7 @@ function App() {
     <Header />
 
     <Routes>
-      <Route path="/" element={<Home />} />
+      <Route path="/Interactive-Chess-Opening" element={<Home />} />
       <Route path="/openings" element={<OpeningLibrary />} />
       <Route path="/explorer" element={<ChessExplorer />} />
       <Route path="/about" element={<About />} />
