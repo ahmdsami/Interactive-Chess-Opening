@@ -60,13 +60,6 @@ An interactive chess application built with React that allows users to explore f
 
 ![Home Page - Tablet](src/assets/HomeTabletScreen.png)
 
-### 📱 Mobile Experience
-
-<p align="center">
-  <img src="src/assets/ExplorerMobileScreen.png" width="30%" alt="Chess Explorer Mobile" />
-  <img src="src/assets/OPenMobileScreen.png" width="30%" alt="Opening Library Mobile" />
-</p>
-
 
 ## 🚀 Getting Started
 
