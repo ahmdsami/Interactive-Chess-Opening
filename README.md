@@ -64,6 +64,7 @@ An interactive chess application built with React that allows users to explore f
     </td>
   </tr>
 </table>
+
 ## 🚀 Getting Started
 
 Follow these steps to run the project locally.
