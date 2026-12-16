@@ -9,12 +9,30 @@ export default function About() {
     return (
         <main className={Styles.about}>
             <section className={Styles.aboutHero}>
-                <span>ABOUT THE PROJECT</span>
-                <h1>More Than Just a Chessboard</h1>
-                <p>
-                    Discover the ideas, technology, and passion
-                    behind Chess Explorer.
-                </p>
+                <div className={Styles.heroContent}>
+                    <span>♜ &nbsp; ABOUT THE PROJECT</span>
+
+                    <h1>
+                        More Than Just a
+                        <em> Chessboard.</em>
+                    </h1>
+
+                    <p>
+                        Discover the ideas, technology, and passion
+                        behind Chess Explorer. Explore openings,
+                        understand positions, and experience chess
+                        in a whole new way.
+                    </p>
+
+                    <div className={Styles.heroAccent}>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+
+                <div className={Styles.heroVisual}>
+                    <img src={blackKing} alt="" />
+                </div>
             </section>
             <section className={Styles.aboutIntro}>
                 <div className={Styles.introContent}>
