@@ -3,6 +3,19 @@
     background: #222;
     color: #f5f5f5;
 }
+/*
+<section className={Styles.aboutHero}>
+    <div>
+        <span>ABOUT THE PROJECT</span>
+        <h1>More Than Just a Chessboard</h1>
+        <p>
+            Discover the ideas, technology, and passion
+            behind Chess Explorer.
+        </p>
+    </div>
+    <img src= {heroBg} alt="Hero Image" />
+</section>
+*/
 
 .aboutHero {
     min-height: 480px;
@@ -131,6 +144,7 @@
         padding: 80px 5%;
     }
 }
+
 
 
 .aboutIntro {
