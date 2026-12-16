@@ -36,23 +36,27 @@ An interactive chess application built with React that allows users to explore f
 - Mobile-friendly hamburger menu.
 <table>
   <tr>
-    <td width="50%">
-      <img src="src/assets/HomePcScreen.png" width="100%" height="220" style="object-fit: cover;" alt="Home Page - Desktop" />
-      <p align="center"><b>Home Page</b></p>
+    <td width="50%" align="center">
+      <img src="src/assets/homePc.png" width="100%" height="220" style="object-fit: cover;" alt="Home Page" />
+      <br />
+      <b>Home Page</b>
     </td>
-    <td width="50%">
-      <img src="src/assets/ChessExplorerPcScreen.png" width="100%" height="220" style="object-fit: cover;" alt="Chess Explorer - Desktop" />
-      <p align="center"><b>Chess Explorer</b></p>
+    <td width="50%" align="center">
+      <img src="src/assets/explorerPc.png" width="100%" height="220" style="object-fit: cover;" alt="Chess Explorer" />
+      <br />
+      <b>Chess Explorer</b>
     </td>
   </tr>
   <tr>
-    <td width="50%">
-      <img src="src/assets/OpeningLibraryPcScreen.png" width="100%" height="220" style="object-fit: cover;" alt="Opening Library - Desktop" />
-      <p align="center"><b>Opening Library</b></p>
+    <td width="50%" align="center">
+      <img src="src/assets/aopening.png" width="100%" height="220" style="object-fit: cover;" alt="Opening Library" />
+      <br />
+      <b>Opening Library</b>
     </td>
-    <td width="50%">
-      <img src="src/assets/HomeTabletScreen.png" width="100%" height="220" style="object-fit: cover;" alt="Home Page - Tablet" />
-      <p align="center"><b>Tablet View</b></p>
+    <td width="50%" align="center">
+      <img src="src/assets/aboutPc.png" width="100%" height="220" style="object-fit: cover;" alt="About Page" />
+      <br />
+      <b>About Page</b>
     </td>
   </tr>
 </table>
