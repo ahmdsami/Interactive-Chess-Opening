@@ -1,4 +1,3 @@
-import heroBg from '../assets/AboutHeroBg.png'
 import Styles from './About.module.css'
 import { Link } from 'react-router-dom'
 import blackKing from '../assets/pieces/bK.svg';
