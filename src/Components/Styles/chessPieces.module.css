@@ -1,0 +1,8 @@
+.chessPiece {
+    width: 95%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    display: block;
+    pointer-events: none;
+    user-select: none;
+}
