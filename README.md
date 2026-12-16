@@ -49,7 +49,7 @@ An interactive chess application built with React that allows users to explore f
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="src/assets/aopening.png" width="100%" height="220" style="object-fit: cover;" alt="Opening Library" />
+      <img src="src/assets/opening.png" width="100%" height="220" style="object-fit: cover;" alt="Opening Library" />
       <br />
       <b>Opening Library</b>
     </td>
