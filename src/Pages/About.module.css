@@ -134,16 +134,60 @@
 
 
 .aboutIntro {
-    padding: 90px 6%;
-    background: #292929;
+    padding: 100px 8%;
+    background: linear-gradient(135deg, #191919, #252525);
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    align-items: center;
+    gap: 70px;
+}
+
+.introVisual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 0;
+}
+
+.knightFrame {
+    width: 100%;
+    max-width: 420px;
+    min-height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+
+    background:
+        radial-gradient(circle, rgba(201, 154, 69, 0.16), transparent 65%),
+        #151515;
+
+    border: 1px solid rgba(201, 154, 69, 0.35);
+    border-radius: 22px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+
+    img {
+        width: 65%;
+        max-width: 230px;
+        height: 220px;
+        object-fit: contain;
+        filter: drop-shadow(0 12px 20px rgba(0, 0, 0, 0.6));
+    }
+
+    span {
+        color: #d6a64f;
+        font-size: 0.72rem;
+        font-weight: 800;
+        letter-spacing: 2px;
+        text-align: center;
+    }
 }
 
 .introContent {
-    max-width: 850px;
-    margin: 0 auto;
-    text-align: center;
+    max-width: 650px;
 
-    span {
+    > span {
         color: #c99a45;
         font-size: 0.85rem;
         font-weight: 800;
@@ -151,9 +195,16 @@
     }
 
     h2 {
-        color: #f2bd62;
-        font-size: clamp(1.8rem, 4vw, 2.8rem);
-        margin: 18px 0 25px;
+        color: #f5f5f5;
+        font-family: Georgia, serif;
+        font-size: clamp(2rem, 4vw, 3.2rem);
+        line-height: 1.2;
+        margin: 20px 0 25px;
+    }
+
+    h2 em {
+        color: #d6a64f;
+        font-style: normal;
     }
 
     p {
@@ -162,7 +213,59 @@
         line-height: 1.9;
         margin-bottom: 18px;
     }
+
+    .introDivider {
+        width: 90px;
+        height: 3px;
+        background: #c99a45;
+        margin: 25px 0;
+        border-radius: 5px;
+    }
+
+    .introQuote {
+        color: #d6a64f;
+        font-family: Georgia, serif;
+        font-style: italic;
+        font-size: 1.1rem;
+    }
 }
+
+@media (max-width: 800px) {
+    .aboutIntro {
+        grid-template-columns: 1fr;
+        gap: 45px;
+        padding: 75px 6%;
+    }
+
+    .knightFrame {
+        max-width: 350px;
+        min-height: 300px;
+    }
+
+    .introContent {
+        text-align: center;
+        margin: 0 auto;
+
+        .introDivider {
+            margin: 25px auto;
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    .aboutIntro {
+        padding: 60px 5%;
+    }
+
+    .knightFrame {
+        min-height: 260px;
+
+        img {
+            height: 170px;
+        }
+    }
+}
+
 
 @media (max-width: 600px) {
     .aboutIntro {
@@ -201,31 +304,65 @@
     }
 }
 
+
+.techStack {
+    padding: 100px 8%;
+    background: #151515;
+}
+
+.techHeader {
+    max-width: 750px;
+    margin: 0 auto 55px;
+    text-align: center;
+
+    span {
+        color: #c99a45;
+        font-size: 0.85rem;
+        font-weight: 800;
+        letter-spacing: 3px;
+    }
+
+    h2 {
+        color: #f5f5f5;
+        font-family: Georgia, serif;
+        font-size: clamp(1.9rem, 4vw, 3rem);
+        margin: 18px 0;
+    }
+
+    p {
+        color: #aaa;
+        font-size: 1.05rem;
+        line-height: 1.7;
+    }
+}
+
 .techGrid {
     max-width: 1100px;
     margin: 0 auto;
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 25px;
+    gap: 22px;
 }
 
 .techCard {
+    min-height: 230px;
     padding: 30px 25px;
-    background: #292929;
+    background: linear-gradient(145deg, #222, #191919);
     border: 1px solid rgba(201, 154, 69, 0.2);
     border-radius: 16px;
-    transition: 0.3s ease;
+    transition: transform 0.3s ease, border-color 0.3s ease,
+                box-shadow 0.3s ease;
 
     &:hover {
-        transform: translateY(-6px);
+        transform: translateY(-7px);
         border-color: #c99a45;
-        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
     }
 
     h3 {
         color: #f2bd62;
-        font-size: 1.3rem;
-        margin-bottom: 12px;
+        font-size: 1.25rem;
+        margin: 20px 0 10px;
     }
 
     p {
@@ -233,6 +370,37 @@
         line-height: 1.7;
         font-size: 0.95rem;
     }
+}
+
+.techIcon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    font-size: 1.6rem;
+    font-weight: 900;
+    background: rgba(201, 154, 69, 0.12);
+    border: 1px solid rgba(201, 154, 69, 0.3);
+    color: #e5b75f;
+}
+
+.jsIcon {
+    font-size: 1.1rem;
+    font-family: monospace;
+}
+
+.cssIcon {
+    font-size: 2rem;
+}
+
+.routerIcon {
+    font-size: 2rem;
+}
+
+.chessIcon {
+    font-size: 1.8rem;
 }
 
 @media (max-width: 900px) {
@@ -250,15 +418,44 @@
         grid-template-columns: 1fr;
         gap: 18px;
     }
+
+    .techCard {
+        min-height: auto;
+    }
 }
 
 
-.aboutCTA {
-    padding: 100px 6%;
-    background: #292929;
-    text-align: center;
 
-    span {
+.aboutCTA {
+    padding: 90px 8%;
+    min-height: 380px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 55px;
+    text-align: left;
+    overflow: hidden;
+
+    background:
+        radial-gradient(circle at 25% 50%, rgba(201, 154, 69, 0.14), transparent 35%),
+        linear-gradient(120deg, #202020, #111);
+    border-top: 1px solid rgba(201, 154, 69, 0.2);
+}
+
+.ctaVisual {
+    img {
+        width: 190px;
+        height: 230px;
+        object-fit: contain;
+        filter: drop-shadow(0 12px 22px rgba(0, 0, 0, 0.65));
+        animation: kingFloat 4s ease-in-out infinite;
+    }
+}
+
+.ctaContent {
+    max-width: 620px;
+
+    > span {
         color: #c99a45;
         font-size: 0.85rem;
         font-weight: 800;
@@ -266,16 +463,23 @@
     }
 
     h2 {
-        color: #f2bd62;
-        font-size: clamp(2rem, 4vw, 3rem);
-        margin: 20px 0;
+        color: #f5f5f5;
+        font-family: Georgia, serif;
+        font-size: clamp(2rem, 4vw, 3.2rem);
+        line-height: 1.2;
+        margin: 18px 0;
+    }
+
+    h2 em {
+        color: #d6a64f;
+        font-style: normal;
     }
 
     p {
         color: #bdbdbd;
-        max-width: 650px;
-        margin: 0 auto 30px;
+        max-width: 550px;
         line-height: 1.8;
+        margin-bottom: 28px;
     }
 }
 
@@ -283,23 +487,36 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding: 14px 24px;
-    border-radius: 12px;
-    background: #c99a45;
-    color: #222;
+    gap: 12px;
+    padding: 15px 25px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #e4b85e, #bd8735);
+    color: #171717;
     text-decoration: none;
     font-weight: 800;
-    transition: 0.3s ease;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 
     &:hover {
-        background: #e0b45f;
-        transform: translateY(-3px);
-        box-shadow: 0 8px 22px rgba(201, 154, 69, 0.25);
+        transform: translateY(-4px);
+        box-shadow: 0 10px 25px rgba(201, 154, 69, 0.25);
     }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 650px) {
     .aboutCTA {
-        padding: 75px 5%;
+        padding: 70px 6%;
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .ctaVisual img {
+        width: 140px;
+        height: 160px;
+    }
+
+    .ctaContent p {
+        margin-left: auto;
+        margin-right: auto;
     }
 }
