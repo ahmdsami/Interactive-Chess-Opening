@@ -5,37 +5,125 @@
 }
 
 .aboutHero {
-    min-height: 420px;
-    padding: 100px 6%;
+    min-height: 480px;
+    padding: 90px 8%;
     display: flex;
-    flex-direction: column;
-    justify-content: center;
     align-items: center;
-    text-align: center;
+    justify-content: space-between;
+    gap: 40px;
+    position: relative;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 75% 50%,
+            rgba(201, 154, 69, 0.16),
+            transparent 35%
+        ),
+        linear-gradient(120deg, #101010, #222 65%, #151515);
+
+    border-bottom: 1px solid rgba(201, 154, 69, 0.25);
+}
+
+.heroContent {
+    flex: 1;
+    max-width: 680px;
+    position: relative;
+    z-index: 2;
 
     span {
-        color: #c99a45;
+        color: #d6a64f;
         font-size: 0.85rem;
         font-weight: 800;
         letter-spacing: 3px;
-        margin-bottom: 20px;
     }
 
     h1 {
-        color: #f2bd62;
-        font-size: clamp(2.2rem, 5vw, 4rem);
-        line-height: 1.2;
-        max-width: 850px;
-        margin-bottom: 20px;
+        color: #f5f5f5;
+        font-family: Georgia, serif;
+        font-size: clamp(2.5rem, 5vw, 4.5rem);
+        line-height: 1.12;
+        margin: 24px 0;
+    }
+
+    h1 em {
+        color: #d6a64f;
+        font-style: normal;
     }
 
     p {
-        color: #bdbdbd;
-        font-size: clamp(1rem, 2vw, 1.2rem);
-        line-height: 1.7;
-        max-width: 650px;
+        color: #c4c4c4;
+        font-size: clamp(1rem, 1.5vw, 1.15rem);
+        line-height: 1.8;
+        max-width: 560px;
     }
 }
+
+.heroVisual {
+    flex: 0 1 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    img {
+        width: 100%;
+        max-width: 260px;
+        filter: drop-shadow(0 15px 25px rgba(0, 0, 0, 0.7));
+        animation: kingFloat 4s ease-in-out infinite;
+    }
+}
+
+.heroAccent {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 30px;
+
+    span:first-child {
+        width: 170px;
+        height: 2px;
+        background: linear-gradient(to right, #d6a64f, transparent);
+    }
+
+    span:last-child {
+        width: 10px;
+        height: 10px;
+        border: 2px solid #d6a64f;
+        transform: rotate(45deg);
+    }
+}
+
+@keyframes kingFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@media (max-width: 700px) {
+    .aboutHero {
+        min-height: auto;
+        padding: 75px 6%;
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .heroVisual {
+        flex-basis: auto;
+
+        img {
+            max-width: 160px;
+        }
+    }
+
+    .heroAccent {
+        justify-content: center;
+    }
+}
+
 
 @media (max-width: 600px) {
     .aboutHero {
