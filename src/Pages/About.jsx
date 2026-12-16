@@ -34,42 +34,6 @@ export default function About() {
                     <img src={blackKing} alt="" />
                 </div>
             </section>
-            <section className={Styles.aboutIntro}>
-                <div className={Styles.introVisual}>
-                    <div className={Styles.knightFrame}>
-                        <img src={whiteKnight} alt="Chess knight" />
-                        <span>STRATEGY. KNOWLEDGE. DISCOVERY.</span>
-                    </div>
-                </div>
-
-                <div className={Styles.introContent}>
-                    <span>OUR PURPOSE</span>
-
-                    <h2>
-                        Explore. Learn.
-                        <em> Understand.</em>
-                    </h2>
-
-                    <p>
-                        Chess Explorer is an interactive platform designed
-                        to help chess enthusiasts discover famous openings,
-                        explore chess positions, and understand the flow
-                        of a game.
-                    </p>
-
-                    <p>
-                        Whether you're studying an opening or replaying
-                        a complete chess game, our goal is to make learning
-                        chess more engaging and accessible.
-                    </p>
-
-                    <div className={Styles.introDivider}></div>
-
-                    <p className={Styles.introQuote}>
-                        Every move has a story. Discover yours.
-                    </p>
-                </div>
-            </section>
             <section className={Styles.techStack}>
                 <div className={Styles.techHeader}>
                     <span>BUILT WITH</span>
@@ -82,26 +46,31 @@ export default function About() {
 
                 <div className={Styles.techGrid}>
                     <div className={Styles.techCard}>
+                        <div className={`${Styles.techIcon} ${Styles.reactIcon}`}>⚛</div>
                         <h3>React.js</h3>
                         <p>Building reusable and interactive UI components.</p>
                     </div>
 
                     <div className={Styles.techCard}>
+                        <div className={`${Styles.techIcon} ${Styles.jsIcon}`}>JS</div>
                         <h3>JavaScript</h3>
                         <p>Managing application logic and user interactions.</p>
                     </div>
 
                     <div className={Styles.techCard}>
+                        <div className={`${Styles.techIcon} ${Styles.cssIcon}`}>#</div>
                         <h3>CSS Modules</h3>
                         <p>Creating responsive layouts and component styling.</p>
                     </div>
 
                     <div className={Styles.techCard}>
+                        <div className={`${Styles.techIcon} ${Styles.routerIcon}`}>⇄</div>
                         <h3>React Router</h3>
                         <p>Managing navigation between application pages.</p>
                     </div>
 
                     <div className={Styles.techCard}>
+                        <div className={`${Styles.techIcon} ${Styles.chessIcon}`}>♟</div>
                         <h3>chess.js</h3>
                         <p>Handling chess rules, legal moves, and game logic.</p>
                     </div>
@@ -109,17 +78,30 @@ export default function About() {
             </section>
 
             <section className={Styles.aboutCTA}>
-                <span>READY TO EXPLORE?</span>
-                <h2>Your Chess Journey Starts Here.</h2>
-                <p>
-                    Discover famous openings, explore chess positions,
-                    and replay your favorite games.
-                </p>
+                <div className={Styles.ctaVisual}>
+                    <img src={whiteQueen} alt="" />
+                </div>
 
-                <Link to="/openings" className={Styles.ctaButton}>
-                    Explore Chess Openings
-                </Link>
+                <div className={Styles.ctaContent}>
+                    <span>READY TO EXPLORE?</span>
+
+                    <h2>
+                        Your Chess Journey
+                        <em> Starts Here.</em>
+                    </h2>
+
+                    <p>
+                        Discover famous openings, explore chess positions,
+                        and replay your favorite games.
+                    </p>
+
+                    <Link to="/openings" className={Styles.ctaButton}>
+                        Explore Chess Openings
+                        <span> → </span>
+                    </Link>
+                </div>
             </section>
+
         </main>
     )
 }
