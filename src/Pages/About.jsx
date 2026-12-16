@@ -35,19 +35,38 @@ export default function About() {
                 </div>
             </section>
             <section className={Styles.aboutIntro}>
+                <div className={Styles.introVisual}>
+                    <div className={Styles.knightFrame}>
+                        <img src={whiteKnight} alt="Chess knight" />
+                        <span>STRATEGY. KNOWLEDGE. DISCOVERY.</span>
+                    </div>
+                </div>
+
                 <div className={Styles.introContent}>
                     <span>OUR PURPOSE</span>
-                    <h2>Explore. Learn. Understand.</h2>
+
+                    <h2>
+                        Explore. Learn.
+                        <em> Understand.</em>
+                    </h2>
+
                     <p>
                         Chess Explorer is an interactive platform designed
                         to help chess enthusiasts discover famous openings,
                         explore chess positions, and understand the flow
                         of a game.
                     </p>
+
                     <p>
                         Whether you're studying an opening or replaying
-                        a complete chess game, the goal is to make learning
+                        a complete chess game, our goal is to make learning
                         chess more engaging and accessible.
+                    </p>
+
+                    <div className={Styles.introDivider}></div>
+
+                    <p className={Styles.introQuote}>
+                        Every move has a story. Discover yours.
                     </p>
                 </div>
             </section>
