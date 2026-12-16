@@ -3,20 +3,6 @@
     background: #222;
     color: #f5f5f5;
 }
-/*
-<section className={Styles.aboutHero}>
-    <div>
-        <span>ABOUT THE PROJECT</span>
-        <h1>More Than Just a Chessboard</h1>
-        <p>
-            Discover the ideas, technology, and passion
-            behind Chess Explorer.
-        </p>
-    </div>
-    <img src= {heroBg} alt="Hero Image" />
-</section>
-*/
-
 .aboutHero {
     min-height: 480px;
     padding: 90px 8%;
@@ -37,20 +23,17 @@
 
     border-bottom: 1px solid rgba(201, 154, 69, 0.25);
 }
-
 .heroContent {
     flex: 1;
     max-width: 680px;
     position: relative;
     z-index: 2;
-
     span {
         color: #d6a64f;
         font-size: 0.85rem;
         font-weight: 800;
         letter-spacing: 3px;
     }
-
     h1 {
         color: #f5f5f5;
         font-family: Georgia, serif;
@@ -58,12 +41,10 @@
         line-height: 1.12;
         margin: 24px 0;
     }
-
     h1 em {
         color: #d6a64f;
         font-style: normal;
     }
-
     p {
         color: #c4c4c4;
         font-size: clamp(1rem, 1.5vw, 1.15rem);
@@ -71,13 +52,11 @@
         max-width: 560px;
     }
 }
-
 .heroVisual {
     flex: 0 1 300px;
     display: flex;
     justify-content: center;
     align-items: center;
-
     img {
         width: 100%;
         max-width: 260px;
@@ -85,7 +64,6 @@
         animation: kingFloat 4s ease-in-out infinite;
     }
 }
-
 .heroAccent {
     display: flex;
     align-items: center;
@@ -155,14 +133,12 @@
     align-items: center;
     gap: 70px;
 }
-
 .introVisual {
     display: flex;
     justify-content: center;
     align-items: center;
     min-width: 0;
 }
-
 .knightFrame {
     width: 100%;
     max-width: 420px;
@@ -172,7 +148,6 @@
     justify-content: center;
     align-items: center;
     gap: 25px;
-
     background:
         radial-gradient(circle, rgba(201, 154, 69, 0.16), transparent 65%),
         #151515;
@@ -180,7 +155,6 @@
     border: 1px solid rgba(201, 154, 69, 0.35);
     border-radius: 22px;
     box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
-
     img {
         width: 65%;
         max-width: 230px;
@@ -188,7 +162,6 @@
         object-fit: contain;
         filter: drop-shadow(0 12px 20px rgba(0, 0, 0, 0.6));
     }
-
     span {
         color: #d6a64f;
         font-size: 0.72rem;
