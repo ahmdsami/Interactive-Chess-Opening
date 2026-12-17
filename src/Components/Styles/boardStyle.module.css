@@ -96,6 +96,26 @@ audio {
     }
 }
 
+.importToggle,
+button {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid rgba(201, 154, 69, 0.35);
+    border-radius: 8px;
+    background: #252525;
+    color: #d6a64f;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.25s ease, border-color 0.25s ease;
+
+    &:hover {
+        background: #333;
+        border-color: #d6a64f;
+    }
+}
+
 .loadPgnArea {
     width: 100%;
     padding: 20px 0;
@@ -109,20 +129,6 @@ audio {
         outline: 1px solid black;
         font-size: 18px;
         padding: 8px;
-    }
-    
-    button {
-        width: 100%;
-        padding: 12px 0;
-        border-radius: 16px;
-        outline: none;
-        border: none;
-        font-size: 16px;
-        font-weight: 700;
-        background-color: #011b15;
-        color: #04951f;
-        margin-top: 12px;
-        cursor: pointer;
     }
 }
 
@@ -172,9 +178,6 @@ audio {
         }
     }
 }
-
-
-
 
 .controls {
     width:100%;
